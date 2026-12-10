@@ -41,9 +41,9 @@ public class Triangle extends Shape {
     public String toString() {
         return "Triangle Area for height: " + getHeight() +
                 ", and Base: " + getBase() +
-                " is: " + calculateArea() +
+                " is: " + String.format("%.2f",calculateArea()) +
                 ".\nEquilateral Triangle Perimeter for height: " + getHeight() +
                 ", and Base: " + getBase() +
-                " is: " + calculateCircumference();
+                " is: " + String.format("%.2f",calculateCircumference());
     }
 }

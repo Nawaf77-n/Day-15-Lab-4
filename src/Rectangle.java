@@ -40,8 +40,8 @@ public class Rectangle extends Shape {
     public String toString() {
         return "Rectangle Area for length: " + getHeight() +
                 ", and Width: " + getWidth() +
-                " is: " + calculateArea() +
+                " is: " + String.format("%.2f",calculateArea()) +
                 ".\nRectangle Perimeter for length: " + getHeight() +
-                " is: " + calculateCircumference();
+                " is: " + String.format("%.2f",calculateCircumference());
     }
 }

@@ -31,8 +31,8 @@ public class Circle extends Shape {
     @Override
     public String toString() {
         return "Circle Area for radius: " + getRadius() +
-                " is: " + calculateArea() +
+                " is: " + String.format("%.2f", calculateArea()) +
                 ".\nCircle Circumference for radius: " + getRadius() +
-                " is: " + calculateCircumference();
+                " is: " + String.format("%.2f",calculateCircumference());
     }
 }
